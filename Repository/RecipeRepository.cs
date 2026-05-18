@@ -7,59 +7,59 @@ using System.Text;
 using System.Threading.Tasks;
 using Microsoft.Data.SqlClient;
 using PROJETO_FINAL.Models;
-    
+
 namespace PROJETO_FINAL.Repository
+{
+    public class RecipeRepository
     {
-        public class RecipeRepository
+        private string connectionString = "Server=localhost;Database=RecipesDB;Trusted_Connection=True;TrustServerCertificate=True";
+        public Recipe Create(Recipe recipe)
         {
-            private string connectionString = "Server=localhost;Database=RecipesDB;Trusted_Connection=True;TrustServerCertificate=True";
-            public Recipe Create(Recipe recipe)
+            using (SqlConnection connection = new SqlConnection(connectionString))
             {
-                using (SqlConnection connection = new SqlConnection(connectionString))
-                {
-                    connection.Open();
-                    string sql = @"INSERT INTO Recipes (Title, PreparationMethod, PreparationTime, CategoryId, DifficultyId)
+                connection.Open();
+                string sql = @"INSERT INTO Recipes (Title, PreparationMethod, PreparationTime, CategoryId, DifficultyId)
                               VALUES (@Title, @PreparationMethod, @PreparationTime, @CategoryId, @DifficultyId);
                              SELECT SCOPE_IDENTITY();";
 
-                    using (SqlCommand command = new SqlCommand(sql, connection))
-                    {
-                        command.Parameters.AddWithValue("@Title", recipe.Title);
-                        command.Parameters.AddWithValue("@PreparationMethod", recipe.PreparationMethod);
-                        command.Parameters.AddWithValue("@PreparationTime", recipe.PreparationTime);
-                        command.Parameters.AddWithValue("@CategoryId", recipe.CategoryId);
-                        command.Parameters.AddWithValue("@DifficultyId", recipe.DifficultyId);
+                using (SqlCommand command = new SqlCommand(sql, connection))
+                {
+                    command.Parameters.AddWithValue("@Title", recipe.Title);
+                    command.Parameters.AddWithValue("@PreparationMethod", recipe.PreparationMethod);
+                    command.Parameters.AddWithValue("@PreparationTime", recipe.PreparationTime);
+                    command.Parameters.AddWithValue("@CategoryId", recipe.CategoryId);
+                    command.Parameters.AddWithValue("@DifficultyId", recipe.DifficultyId);
 
-                        var id = Convert.ToInt32(command.ExecuteScalar());
-                        recipe.Id = id;
-                    }
+                    var id = Convert.ToInt32(command.ExecuteScalar());
+                    recipe.Id = id;
+                }
 
-                    foreach (var ri in recipe.RecipeIngredient)
-                    {
-                        string ingredientSql = @"INSERT INTO RecipeIngredients 
+                foreach (var ri in recipe.RecipeIngredient)
+                {
+                    string ingredientSql = @"INSERT INTO RecipeIngredients 
                                     (RecipeId, IngredientId, Quantity, Unit)
                                     VALUES (@RecipeId, @IngredientId, @Quantity, @Unit)";
 
-                        using (SqlCommand ingredientCommand = new SqlCommand(ingredientSql, connection))
-                        {
-                            ingredientCommand.Parameters.AddWithValue("@RecipeId", recipe.Id);
-                            ingredientCommand.Parameters.AddWithValue("@IngredientId", ri.IngredientId);
-                            ingredientCommand.Parameters.AddWithValue("@Quantity", ri.Quantity);
-                            ingredientCommand.Parameters.AddWithValue("@Unit", ri.Unit);
+                    using (SqlCommand ingredientCommand = new SqlCommand(ingredientSql, connection))
+                    {
+                        ingredientCommand.Parameters.AddWithValue("@RecipeId", recipe.Id);
+                        ingredientCommand.Parameters.AddWithValue("@IngredientId", ri.IngredientId);
+                        ingredientCommand.Parameters.AddWithValue("@Quantity", ri.Quantity);
+                        ingredientCommand.Parameters.AddWithValue("@Unit", ri.Unit);
 
-                            ingredientCommand.ExecuteNonQuery();
-                        }
+                        ingredientCommand.ExecuteNonQuery();
                     }
                 }
-                return recipe;
             }
+            return recipe;
+        }
 
-            public Recipe? RetrievedById(int id)
-            {
-                using SqlConnection connection = new SqlConnection(connectionString);
-                connection.Open();
+        public Recipe? RetrievedById(int id)
+        {
+            using SqlConnection connection = new SqlConnection(connectionString);
+            connection.Open();
 
-                string sql = @"
+            string sql = @"
         SELECT
             r.Id,
             r.Title,
@@ -67,135 +67,83 @@ namespace PROJETO_FINAL.Repository
             r.PreparationTime,
             r.CategoryId,
             r.DifficultyId,
-            ri.Id AS RecipeIngredientId,
+            ri.Id AS RecipeIngredientId, 
+            c.Name AS CategoryName,
+            d.Name AS DifficultyName,
+            i.Name AS IngredientName,
             ri.IngredientId,
             ri.Quantity,
             ri.Unit
-        FROM Recipes r
-        LEFT JOIN RecipeIngredients ri ON r.Id = ri.RecipeId
-        WHERE r.Id = @Id";
 
-                using SqlCommand command = new SqlCommand(sql, connection);
-                command.Parameters.AddWithValue("@Id", id);
+            FROM Recipes r
 
-                using SqlDataReader reader = command.ExecuteReader();
+            JOIN Categories c
+            ON r.CategoryId = c.Id
 
-                Recipe? recipe = null;
+             JOIN Difficulties d
+            ON r.DifficultyId = d.Id
 
-                while (reader.Read())
-                {
-                    if (recipe == null)
-                    {
-                        recipe = new Recipe
-                        {
-                            Id = Convert.ToInt32(reader["Id"]),
-                            Title = reader["Title"].ToString(),
-                            PreparationMethod = reader["PreparationMethod"].ToString(),
-                            PreparationTime = Convert.ToInt32(reader["PreparationTime"]),
-                            CategoryId = Convert.ToInt32(reader["CategoryId"]),
-                            DifficultyId = Convert.ToInt32(reader["DifficultyId"]),
-                            RecipeIngredient = new List<RecipeIngredient>()
-                        };
-                    }
+            LEFT JOIN RecipeIngredients ri
+            ON r.Id = ri.RecipeId
 
-                    if (reader["RecipeIngredientId"] != DBNull.Value)
-                    {
-                        RecipeIngredient recipeIngredient = new RecipeIngredient
-                        {
-                            Id = Convert.ToInt32(reader["RecipeIngredientId"]),
-                            IngredientId = Convert.ToInt32(reader["IngredientId"]),
-                            Quantity = Convert.ToDouble(reader["Quantity"]),
-                            Unit = reader["Unit"].ToString()
-                        };
+            LEFT JOIN Ingredients i
+            ON ri.IngredientId = i.Id
+            WHERE r.Id = @Id";
 
-                        recipe.RecipeIngredient.Add(recipeIngredient);
-                    }
-                }
+            using SqlCommand command = new SqlCommand(sql, connection);
+            command.Parameters.AddWithValue("@Id", id);
 
-                return recipe;
-            }
+            using SqlDataReader reader = command.ExecuteReader();
 
-            public List<Recipe> RetrieveAll()
+            Recipe? recipe = null;
+
+            while (reader.Read())
             {
-                List<Recipe> recipes = new List<Recipe>();
-                using (SqlConnection connection = new SqlConnection(connectionString))
+                if (recipe == null)
                 {
-                    connection.Open();
-                    string sql = "SELECT * FROM Recipes";
-                    using (SqlCommand command = new SqlCommand(sql, connection))
-                    using (SqlDataReader reader = command.ExecuteReader())
+                    recipe = new Recipe
                     {
-                        while (reader.Read())
-                        {
-                            Recipe recipe = new Recipe
-                            {
-                                Id = Convert.ToInt32(reader["Id"]),
-                                Title = reader["Title"].ToString(),
-                                PreparationMethod = reader["PreparationMethod"].ToString(),
-                                PreparationTime = Convert.ToInt32(reader["PreparationTime"]),
-                                CategoryId = Convert.ToInt32(reader["CategoryId"]),
-                                DifficultyId = Convert.ToInt32(reader["DifficultyId"])
-                            };
-                            recipes.Add(recipe);
-                        }
-                    }
+                        Id = Convert.ToInt32(reader["Id"]),
+                        Title = reader["Title"].ToString(),
+                        PreparationMethod = reader["PreparationMethod"].ToString(),
+                        PreparationTime = Convert.ToInt32(reader["PreparationTime"]),
+                        CategoryId = Convert.ToInt32(reader["CategoryId"]),
+                        DifficultyId = Convert.ToInt32(reader["DifficultyId"]),
+
+                        CategoryName = reader["CategoryName"].ToString(),
+                        DifficultyName = reader["DifficultyName"].ToString(),
+
+                        RecipeIngredient = new List<RecipeIngredient>(),
+
+
+                    };
                 }
-                return recipes;
-            }
 
-            public void Update(Recipe recipe)
-            {
-                using (SqlConnection connection = new SqlConnection(connectionString))
+                if (reader["RecipeIngredientId"] != DBNull.Value)
                 {
-                    connection.Open();
-                    string sql = @"UPDATE Recipe 
-                             SET Title = @Title, 
-                              PreparationMethod = @PreparationMethod,
-                              PreparationTime = @PreparationTime,
-                              CategoryId = @CategoryId, 
-                            DifficultyId = @DifficultyId
-                            WHERE Id = @Id";
-
-                    using (SqlCommand command = new SqlCommand(sql, connection))
+                    RecipeIngredient recipeIngredient = new RecipeIngredient
                     {
-                        command.Parameters.AddWithValue("@Id", recipe.Id);
-                        command.Parameters.AddWithValue("@Title", recipe.Title);
-                        command.Parameters.AddWithValue("@PreparationMethod", recipe.PreparationMethod);
-                        command.Parameters.AddWithValue("@PreparationTime", recipe.PreparationTime);
-                        command.Parameters.AddWithValue("@CategoryId", recipe.CategoryId);
-                        command.Parameters.AddWithValue("@DifficultyId", recipe.DifficultyId);
-                        command.ExecuteNonQuery();
-                    }
+                        Id = Convert.ToInt32(reader["RecipeIngredientId"]),
+                        IngredientId = Convert.ToInt32(reader["IngredientId"]),
+                        Quantity = Convert.ToDouble(reader["Quantity"]),
+                        Unit = reader["Unit"].ToString()
+                    };
+
+                    recipe.RecipeIngredient.Add(recipeIngredient);
                 }
             }
 
-            public Recipe? Delete(int Id)
-            {
-                Recipe? recipeToDelete = RetrievedById(Id);
-                using (SqlConnection connection = new SqlConnection(connectionString))
-                {
-                    connection.Open();
-                    string sql = "DELETE * FROM Recipes WHERE Id = @Id";
-                    using (SqlCommand command = new SqlCommand(sql, connection))
-                    {
-                        command.Parameters.AddWithValue("@Id", Id);
-                        command.ExecuteNonQuery();
-                    }
-                }
-                return recipeToDelete;
-            }
+            return recipe;
         }
-    }
- 
 
-    public List<Recipe> RetrieveAll()
+        public List<Recipe> RetrieveAll()
         {
             List<Recipe> recipes = new List<Recipe>();
             using (SqlConnection connection = new SqlConnection(connectionString))
             {
                 connection.Open();
                 string sql = "SELECT * FROM Recipes";
-                using (SqlCommand command = new SqlCommand( sql, connection))
+                using (SqlCommand command = new SqlCommand(sql, connection))
                 using (SqlDataReader reader = command.ExecuteReader())
                 {
                     while (reader.Read())
@@ -216,12 +164,12 @@ namespace PROJETO_FINAL.Repository
             return recipes;
         }
 
-        public void Update (Recipe recipe)
+        public void Update(Recipe recipe)
         {
-            using (SqlConnection connection = new SqlConnection( connectionString))
+            using (SqlConnection connection = new SqlConnection(connectionString))
             {
                 connection.Open();
-                string sql = @"UPDATE Recipe 
+                string sql = @"UPDATE Recipes 
                              SET Title = @Title, 
                               PreparationMethod = @PreparationMethod,
                               PreparationTime = @PreparationTime,
@@ -242,20 +190,35 @@ namespace PROJETO_FINAL.Repository
             }
         }
 
-        public Recipe? Delete(int Id)
+
+        public Recipe? Delete(int id)
         {
-            Recipe? recipeToDelete = RetrievedById(Id);
-            using (SqlConnection connection = new SqlConnection(connectionString))
+            Recipe? recipeToDelete = RetrievedById(id);
+
+            if (recipeToDelete == null)
+                return null;
+
+            using SqlConnection connection = new SqlConnection(connectionString);
+            connection.Open();
+
+            string deleteIngredientsSql = "DELETE FROM RecipeIngredients WHERE RecipeId = @Id";
+
+            using (SqlCommand ingredientCommand = new SqlCommand(deleteIngredientsSql, connection))
             {
-                connection.Open();
-                string sql = "DELETE * FROM Recipes WHERE Id = @Id";
-                using (SqlCommand  command = new SqlCommand(sql, connection))
-                {
-                    command.Parameters.AddWithValue("@Id", Id);
-                    command.ExecuteNonQuery();
-                }
+                ingredientCommand.Parameters.AddWithValue("@Id", id);
+                ingredientCommand.ExecuteNonQuery();
             }
+
+            string deleteRecipeSql = "DELETE FROM Recipes WHERE Id = @Id";
+
+            using (SqlCommand recipeCommand = new SqlCommand(deleteRecipeSql, connection))
+            {
+                recipeCommand.Parameters.AddWithValue("@Id", id);
+                recipeCommand.ExecuteNonQuery();
+            }
+
             return recipeToDelete;
         }
     }
 }
+

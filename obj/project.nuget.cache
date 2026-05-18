@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0eLWDjej4X8=",
+  "dgSpecHash": "vKVqb7L60Mg=",
   "success": true,
-  "projectFilePath": "C:\\Users\\hiago\\Desktop\\C#\\Projeto Final Back\\PROJETO FINAL.csproj",
+  "projectFilePath": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\hiago\\.nuget\\packages\\microsoft.bcl.cryptography\\9.0.13\\microsoft.bcl.cryptography.9.0.13.nupkg.sha512",
     "C:\\Users\\hiago\\.nuget\\packages\\microsoft.data.sqlclient\\7.0.0\\microsoft.data.sqlclient.7.0.0.nupkg.sha512",

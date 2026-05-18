@@ -1184,11 +1184,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\hiago\\Desktop\\C#\\Projeto Final Back\\PROJETO FINAL.csproj",
+      "projectUniqueName": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
       "projectName": "PROJETO FINAL",
-      "projectPath": "C:\\Users\\hiago\\Desktop\\C#\\Projeto Final Back\\PROJETO FINAL.csproj",
+      "projectPath": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
       "packagesPath": "C:\\Users\\hiago\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\hiago\\Desktop\\C#\\Projeto Final Back\\obj\\",
+      "outputPath": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

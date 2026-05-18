@@ -15,6 +15,7 @@ namespace PROJETO_FINAL.Models
 
         public double Quantity { get; set; }
         public string? Unit { get; set; }
+        public string? IngredientName { get; set; }
 
         public Recipe? Recipe { get; set; }
         public Ingredient? Ingredient { get; set; }

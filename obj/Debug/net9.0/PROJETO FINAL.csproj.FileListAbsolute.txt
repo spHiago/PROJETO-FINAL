@@ -57,3 +57,4 @@ C:\Users\hiago\Desktop\C#\PROJETO FINAL\obj\Debug\net9.0\refint\PROJETO FINAL.dl
 C:\Users\hiago\Desktop\C#\PROJETO FINAL\obj\Debug\net9.0\PROJETO FINAL.pdb
 C:\Users\hiago\Desktop\C#\PROJETO FINAL\obj\Debug\net9.0\PROJETO FINAL.genruntimeconfig.cache
 C:\Users\hiago\Desktop\C#\PROJETO FINAL\obj\Debug\net9.0\ref\PROJETO FINAL.dll
+C:\Users\hiago\Desktop\C#\PROJETO FINAL\obj\Debug\net9.0\PROJETO FINAL.sourcelink.json
