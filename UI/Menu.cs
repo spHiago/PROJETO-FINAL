@@ -12,7 +12,7 @@ namespace PROJETO_FINAL.UI
     {
         public static void Show()
         {
-            while(true)
+            while (true)
             {
                 Console.Clear();
                 Console.WriteLine("=== INICIALIZANDO ===");
@@ -86,7 +86,7 @@ namespace PROJETO_FINAL.UI
                         Console.Clear();
                         RecipeRepository repositoryRetrieveAll = new RecipeRepository();
 
-                        List<Recipe> recipeList = repository.RetrieveAll();
+                        List<Recipe> recipeList = repositoryRetrieveAll.RetrieveAll();
                         foreach (Recipe recipe in recipeList)
                         {
                             Console.WriteLine($"{recipe.Id} - {recipe.Title}");
@@ -96,11 +96,27 @@ namespace PROJETO_FINAL.UI
 
                     case "4":
                         Console.Clear();
-
+                        RecipeRepository repositoryDelete = new RecipeRepository();
+                        Console.WriteLine("Digite o ID a ser deletado");
+                        int idToDelete = Convert.ToInt32(Console.ReadLine());
+                        Recipe? recipeDelete = repositoryDelete.RetrievedById(idToDelete);
+                        if (recipeDelete != null)
+                        {
+                            repositoryDelete.Delete(idToDelete);
+                            Console.WriteLine($"Receita {recipeDelete.Title} deletada.");
+                            Console.ReadKey();
+                            break;
+                        }
+                        else
+                        {
+                            Console.WriteLine("Receita nao encontrada.");
+                            Console.ReadKey();
+                            break;
+                        }
 
                     case "0":
-                                return;
-                            }
+                        return;
+                }
             }
         }
     }

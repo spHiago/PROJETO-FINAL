@@ -3,26 +3,6 @@
   "WorkspaceRootPath": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\projeto final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:projeto final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\repository\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:repository\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\repository\\recipeingredientsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:repository\\recipeingredientsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -31,16 +11,36 @@
       "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:repository\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:ui\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\projeto final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:projeto final.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\recipe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\repository\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:repository\\reciperepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\recipeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\recipeingredient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\difficulty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\difficulty.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|c:\\users\\hiago\\desktop\\c#\\projeto final\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{FE6854C2-7D2A-100F-0D75-83608C889526}|PROJETO FINAL.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,50 +50,35 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Menu.cs",
               "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\UI\\Menu.cs",
               "RelativeDocumentMoniker": "UI\\Menu.cs",
               "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\UI\\Menu.cs",
               "RelativeToolTip": "UI\\Menu.cs",
-              "ViewState": "AgIAADcAAAAAAAAAAAAQwD4AAABFAAAAAAAAAA==",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAGgAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T12:22:07.118Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "PROJETO FINAL",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
-              "RelativeDocumentMoniker": "PROJETO FINAL.csproj",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
-              "RelativeToolTip": "PROJETO FINAL.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-17T12:21:40.859Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "RecipeRepository.cs",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\RecipeRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\RecipeRepository.cs",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\RecipeRepository.cs",
-              "RelativeToolTip": "Repository\\RecipeRepository.cs",
-              "ViewState": "AgIAAKYAAAAAAAAAAAA5wEkAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T14:14:59.081Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T12:22:07.118Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "PROJETO FINAL.csproj",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
+              "RelativeDocumentMoniker": "PROJETO FINAL.csproj",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\PROJETO FINAL.csproj",
+              "RelativeToolTip": "PROJETO FINAL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-17T12:21:40.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
               "Title": "RecipeIngredientsRepository.cs",
               "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\RecipeIngredientsRepository.cs",
               "RelativeDocumentMoniker": "Repository\\RecipeIngredientsRepository.cs",
@@ -106,72 +91,19 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAXAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T14:05:53.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-16T14:05:53.669Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "CategoryRepository.cs",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\CategoryRepository.cs",
-              "RelativeDocumentMoniker": "Repository\\CategoryRepository.cs",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\CategoryRepository.cs",
-              "RelativeToolTip": "Repository\\CategoryRepository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T12:15:06.752Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Recipe.cs",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Recipe.cs",
-              "RelativeDocumentMoniker": "Models\\Recipe.cs",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Recipe.cs",
-              "RelativeToolTip": "Models\\Recipe.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T14:53:56.108Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "RecipeIngredient.cs",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\RecipeIngredient.cs",
-              "RelativeDocumentMoniker": "Models\\RecipeIngredient.cs",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\RecipeIngredient.cs",
-              "RelativeToolTip": "Models\\RecipeIngredient.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-16T13:38:21.457Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Difficulty.cs",
-              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Difficulty.cs",
-              "RelativeDocumentMoniker": "Models\\Difficulty.cs",
-              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Difficulty.cs",
-              "RelativeToolTip": "Models\\Difficulty.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T12:14:56.074Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 2,
               "Title": "Category.cs",
               "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Category.cs",
               "RelativeDocumentMoniker": "Models\\Category.cs",
@@ -179,8 +111,67 @@
               "RelativeToolTip": "Models\\Category.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-17T12:14:54.794Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-17T12:14:54.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\CategoryRepository.cs",
+              "RelativeToolTip": "Repository\\CategoryRepository.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAowBAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T12:15:06.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RecipeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\RecipeRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\RecipeRepository.cs",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Repository\\RecipeRepository.cs",
+              "RelativeToolTip": "Repository\\RecipeRepository.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAAA5wEkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:14:59.081Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Recipe.cs",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Recipe.cs",
+              "RelativeDocumentMoniker": "Models\\Recipe.cs",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Recipe.cs",
+              "RelativeToolTip": "Models\\Recipe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:53:56.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RecipeIngredient.cs",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\RecipeIngredient.cs",
+              "RelativeDocumentMoniker": "Models\\RecipeIngredient.cs",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\RecipeIngredient.cs",
+              "RelativeToolTip": "Models\\RecipeIngredient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T13:38:21.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Difficulty.cs",
+              "DocumentMoniker": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Difficulty.cs",
+              "RelativeDocumentMoniker": "Models\\Difficulty.cs",
+              "ToolTip": "C:\\Users\\hiago\\Desktop\\C#\\PROJETO FINAL\\Models\\Difficulty.cs",
+              "RelativeToolTip": "Models\\Difficulty.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-17T12:14:56.074Z"
             }
           ]
         }
